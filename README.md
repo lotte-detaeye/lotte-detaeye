@@ -1,5 +1,5 @@
 ## About Me
-Hello :), I'm a researcher (PhD in Literature and Linguistics) who got excited about programming. 
+Hello :), I'm a researcher (I have a PhD in Literature and Linguistics) who got excited about programming. 
 My full name is Lieselot De Taeye; in Germany I go by Lotte.
 
 ## Top Projects
