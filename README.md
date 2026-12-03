@@ -1,5 +1,5 @@
 ## About Me
-Hello :), I'm a former scholar in Literature and Linguistics who got excited about programming. 
+Hello :), I'm a researcher (PhD in Literature and Linguistics) who got excited about programming. 
 My full name is Lieselot De Taeye; in Germany I go by Lotte.
 
 ## Top Projects
@@ -20,8 +20,8 @@ My full name is Lieselot De Taeye; in Germany I go by Lotte.
 - **Tools**: Git, Docker, Docker Compose, Nginx
 - **Web & Databases**: MariaDB, WordPress
 - **Frameworks**: Tailwind CSS, React
-- **NLP and AI Frameworks**: Doccano, LangChain, spaCy, Hugging Face Transformers
-- **Other skills**: TypeScript, Vite, ESLint, PostCSS, basic system administration (SSH, VM management)
+- **NLP and AI Frameworks**: spaCy, Hugging Face, context engineering, setting up MCP servers
+- **Other skills**: TypeScript, Vite, ESLint, PostCSS, system administration (SSH, VM management)
 
 
 
