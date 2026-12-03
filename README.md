@@ -1,6 +1,6 @@
 ## About Me
 Hello :), I'm a researcher (I have a PhD in Literature and Linguistics) who got excited about programming. 
-I am interested in LLMs, especially in how semantic search, fact checking and using augmented data can improve knowledge access and language learning. I love working on open source projects that are focused on human scale and environmentally sustainable AI, and low-resource languages.
+I am interested in machine learning and LLMs, especially in how semantic search, fact checking and using augmented data can improve knowledge access and language learning. I love working on open source projects focused on low-resource languages that prioritize human scale and environmentally sustainable AI.
 My full name is Lieselot De Taeye; in Germany I go by Lotte. 
 
 ## Top Projects
