@@ -1,6 +1,7 @@
 ## About Me
 Hello :), I'm a researcher (I have a PhD in Literature and Linguistics) who got excited about programming. 
-My full name is Lieselot De Taeye; in Germany I go by Lotte.
+I am interested in LLMs, especially in how semantic search, fact checking and using augmented data can improve knowledge access and language learning. I love working on open source projects that are focused on human scale and environmentally sustainable AI, and low-resource languages.
+My full name is Lieselot De Taeye; in Germany I go by Lotte. 
 
 ## Top Projects
 - My_IRC (https://github.com/lotte-detaeye/ft_irc): an IRC server in C++ that is fully compatible with an official client
@@ -20,7 +21,7 @@ My full name is Lieselot De Taeye; in Germany I go by Lotte.
 - **Tools**: Git, Docker, Docker Compose, Nginx
 - **Web & Databases**: MariaDB, WordPress
 - **Frameworks**: Tailwind CSS, React
-- **NLP and AI Frameworks**: spaCy, Hugging Face, context engineering, setting up MCP servers
+- **NLP and AI Frameworks**: spaCy, Hugging Face, RAG systems, context engineering, setting up MCP servers
 - **Other skills**: TypeScript, Vite, ESLint, PostCSS, system administration (SSH, VM management)
 
 
