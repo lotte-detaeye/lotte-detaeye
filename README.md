@@ -17,7 +17,7 @@ My full name is Lieselot De Taeye; in Germany I go by Lotte.
 </p>
 
 ## Technologies & Tools
-- **Languages**: C, C++, Python, HTML, CSS
+- **Languages**: C, C++, Python
 - **Tools**: Git, Docker, Docker Compose, Nginx
 - **Web & Databases**: MariaDB, WordPress
 - **Frameworks**: Tailwind CSS, React
